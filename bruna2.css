@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    background-color: #2f4858;
+    font-family: 'Poiret One', cursive;
+    text-align: center; 
+}
+
+header, footer {
+    background-color: blue;
+    padding: 15px;
+    color: pink;
+}
+
+header {
+    background-color: red;
+    font-size: 25px;
+}
+
+/* Placar e Texto */
+#bloco-score {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.score {
+    background: #2f4858;
+    color: #f6ae2d;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+p { 
+    color: #f6ae2d; 
+    font-size: 24px; 
+}
+
+/* Tabela do jogo */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+td {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #f6ae2d; 
+    font-size: 50px;
+    color: #f6ae2d;
+    cursor: pointer;
+}
+
+/* Botão */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #f6ae2d;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c24908;
+}
